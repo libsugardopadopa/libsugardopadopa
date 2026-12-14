@@ -3,7 +3,7 @@
 ## 自己紹介✨️
 ### 趣味
 - **写真🖼️・カメラ📸**
-- 開発💻
+- **開発**💻
 
 #### 金魚🐠とRust🦀とジュース🍹が好き💗
 
@@ -20,7 +20,7 @@
 ## About Me ✨️
 ### Hobbies
 - **Photography 🖼️ & Cameras 📸**
-- Software Development 💻
+- **Software Development** 💻
 
 #### I love goldfish 🐠, Rust 🦀, and juice 🍹 💗
 
