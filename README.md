@@ -1,16 +1,39 @@
-## Hi there 👋
+# 🎉⭐️ **こんにちは！** ⭐️🎉
 
-<!--
-**libsugardopadopa/libsugardopadopa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 自己紹介✨️
+### 趣味
+- **写真🖼️・カメラ📸**
+- 開発💻
 
-Here are some ideas to get you started:
+#### 金魚🐠とRust🦀とジュース🍹が好き💗
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 技術的な思想
+**OSS**, **ベンダー非依存のGPU・ハードウェアアクセラレーション**, **クロスプラットフォーム**, **再現可能な開発環境**, **セルフホスト**
+### 技術スタック
+**Rust**, **Python**, **TypeScript**, **wgpu**, **WebGPU**, **WebAssembly**, **Docker**
+
+---
+---
+
+# 🎉⭐️ **Hello!** ⭐️🎉
+
+## About Me ✨️
+### Hobbies
+- **Photography 🖼️ & Cameras 📸**
+- Software Development 💻
+
+#### I love goldfish 🐠, Rust 🦀, and juice 🍹 💗
+
+### Technical Philosophy
+**OSS**, **Vendor-Neutral GPU & Hardware Acceleration**, **Cross-Platform Development**, **Reproducible Development Environments**, **Self-Hosting**
+
+### Tech Stack
+**Rust**, **Python**, **TypeScript**, **wgpu**, **WebGPU**, **WebAssembly**, **Docker**
+
+
+
+  
+
+
+
+
